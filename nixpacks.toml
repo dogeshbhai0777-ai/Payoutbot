@@ -1,0 +1,3 @@
+# Ensures the native build toolchain for better-sqlite3 is present on Railway.
+[phases.setup]
+nixPkgs = ["nodejs_20", "python3", "gcc", "gnumake"]
